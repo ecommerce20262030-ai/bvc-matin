@@ -1,21 +1,21 @@
 {
- "date": "2026-11-27T23:17+00:00",
+ "date": "2026-11-30T19:58+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-11-27 · demo=false · 78/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-11-30 · demo=false · 78/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du vendredi 27 novembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n959,55\n+0,41 %\nDepuis le 1er janv. -7,65 %\n▲ 26 en hausse\n■ 10 stables\n▼ 30 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos ré"
+   "extrait": "BVC Matin\nSéance du lundi 30 novembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n966,38\n+0,71 %\nDepuis le 1er janv. -7,00 %\n▲ 41 en hausse\n■ 5 stables\n▼ 20 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos réglag"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "SOTHEMA (SOT) : cours 314,20 MAD (-0,88 % sur la séance, -0,25 % sur 5 séances, -11,69 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 395,00 / 291,00 (à +7,97 % du plus bas)\nRSI 14 : 45 ; moyenne 50 j : 322,86 ; moyenne 200 j : 348,27\nLiquidité : 988 122 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 12 opérations, objectif atteint 67 %, net moyen -1,03 %\nCalcul de l'application · sans IA"
+   "extrait": "TGCC (TGC) : cours 624,00 MAD (-1,73 % sur la séance, -2,04 % sur 5 séances, -32,90 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 950,00 / 559,50 (à +11,53 % du plus bas)\nRSI 14 : 47 ; moyenne 50 j : 632,57 ; moyenne 200 j : 736,85\nLiquidité : 15 000 640 MAD échangés par jour en moyenne (liquide)\nHors zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 23 opérations, objectif atteint 30 %, net moyen -2,48 %\n\nRègles actives :\n\nPassage sous la MM50 (vente)\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 27/11/2026\n\n26 valeurs en hausse, 30 en baisse, 10 stables.\n\nCapitalisation totale : 959,55 Mds MAD (+0,41 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nJET CONTRACTORS : -4,67 %\nDELTA HOLDING : -3,10 %\nALLIANCES : -2,94 %\nCIH : -2,24 %\nT2S GROUP HOLDING : -2,08 %\n\nPlus fortes hausses (valeurs liquides) :\n\nCDM : +2,65 %\nAKDITAL : +2,50 %\nMINIERE TOUISSIT : +2,24 %\nMANAGEM : +1,65 %\nCFG BANK : +1,53 %\n\nZone d'achat de votre méthode : 32 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 30/11/2026\n\n41 valeurs en hausse, 20 en baisse, 5 stables.\n\nCapitalisation totale : 966,38 Mds MAD (+0,71 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nSMI : -2,87 %\nLABEL VIE : -2,35 %\nRISMA : -2,30 %\nTGCC : -1,73 %\nAFRIQUIA GAZ : -1,64 %\n\nPlus fortes hausses (valeurs liquides) :\n\nBMCI : +9,98 %\nCIH : +4,23 %\nATLANTASANAD : +3,74 %\nSGTM : +3,45 %\nSONASID : +2,89 %\n\nZone d'achat de votre méthode : 30 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,19 +23,19 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n31 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,70 % par opération.\nSur l'ensemble des 39 valeurs liquides testées : 0 positives, moyenne -1,80 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nSOTHEMA : -1,03 % (12 op., 67 %)\nVICENNE : -1,13 % (25 op., 68 %)\nBANK OF AFRICA : -1,18 % (38 op., 58 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n29 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,68 % par opération.\nSur l'ensemble des 40 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nSOTHEMA : -0,93 % (12 op., 67 %)\nVICENNE : -1,13 % (25 op., 68 %)\nBANK OF AFRICA : -1,16 % (39 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne"
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nJET CONTRACTORS : -4,67 %, cours 1 450,00, à +3,57 % de son plus bas 52 sem., RSI 39\nDELTA HOLDING : -3,10 %, cours 45,35, à +5,22 % de son plus bas 52 sem., RSI 39\nALLIANCES : -2,94 %, cours 330,00, à +2,48 % de son plus bas 52 sem., RSI 31\nCIH : -2,24 %, cours 305,00, à +4,99 % de son plus bas 52 sem., RSI 42\nT2S GROUP HOLDING : -2,08 %, cours 198,00, à +4,16 % de son plus bas 52 sem., RSI 35\nSNEP : -1,64 %, cours 240,00, à 0,00 % de son plus bas 52 sem., RSI 30\nCIMENTS DU MAROC : -1,62 %, cours 1 398,00, à +3,17 % de son plus bas 52 sem"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nSMI : -2,87 %, cours 3 691,00, à +34,22 % de son plus bas 52 sem., RSI 12\nLABEL VIE : -2,35 %, cours 3 700,00, à +2,78 % de son plus bas 52 sem., RSI 38\nRISMA : -2,30 %, cours 298,00, à +4,20 % de son plus bas 52 sem., RSI 42\nTGCC : -1,73 %, cours 624,00, à +11,53 % de son plus bas 52 sem., RSI 47\nAFRIQUIA GAZ : -1,64 %, cours 3 540,00, à +6,92 % de son plus bas 52 sem., RSI 46\nCIMENTS DU MAROC : -1,22 %, cours 1 381,00, à +1,92 % de son plus bas 52 sem., RSI 39\nWAFA ASSURANCE : -0,89 %, cours 5 550,00, à +21,76 % de son plus bas 52 sem., "
   },
   "ia_verifier_ordre": {
    "ok": true,
-   "extrait": "Achat de 5 AFMA à 1 240,00 MAD (montant 6 200 MAD)\n\nÉcart avec le dernier cours (1 240,00 MAD) : 0,00 %\nFrais d'achat : 44,64 MAD ; coût total : 6 245 MAD\nRevente minimum sans perte : 1 259,25 MAD (+1,55 %)\nÀ l'objectif (+2 %, 1 264,80 MAD) : gain net 28 MAD\nÀ la sortie (-3 %, 1 202,80 MAD) : perte nette -280 MAD\nPoids dans votre capital : 12,5 % (prévu par ligne : 10 000 MAD)\n\nPoints d'attention :\n\nValeur peu liquide : acheter et revendre au prix voulu peut être difficile.\nTrop peu d'opérations passées pour juger la méthode sur cette valeur.\n\nLa décision vous appartient.\n\nCalcul de l'applicat"
+   "extrait": "Achat de 5 AFMA à 1 240,00 MAD (montant 6 200 MAD)\n\nÉcart avec le dernier cours (1 240,00 MAD) : 0,00 %\nFrais d'achat : 44,64 MAD ; coût total : 6 245 MAD\nRevente minimum sans perte : 1 259,25 MAD (+1,55 %)\nÀ l'objectif (+2 %, 1 264,80 MAD) : gain net 28 MAD\nÀ la sortie (-3 %, 1 202,80 MAD) : perte nette -280 MAD\nPoids dans votre capital : 12,5 % (prévu par ligne : 10 000 MAD)\n\nPoints d'attention :\n\nValeur non échangée à la dernière séance : le cours affiché peut être ancien.\nValeur peu liquide : acheter et revendre au prix voulu peut être difficile.\n\nLa décision vous appartient.\n\nCalcul de l'"
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 27/11/2026\n\n26 سهم في ارتفاع، 30 في انخفاض، 10 مستقر.\n\nالرسملة الإجمالية: 959,55 مليار درهم (+0,41 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nJET CONTRACTORS : -4,67 %\nDELTA HOLDING : -3,10 %\nALLIANCES : -2,94 %\nCIH : -2,24 %\nT2S GROUP HOLDING : -2,08 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nCDM : +2,65 %\nAKDITAL : +2,50 %\nMINIERE TOUISSIT : +2,24 %\nMANAGEM : +1,65 %\nCFG BANK : +1,53 %\n\nمنطقة الشراء حسب طريقتك: 32 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 30/11/2026\n\n41 سهم في ارتفاع، 20 في انخفاض، 5 مستقر.\n\nالرسملة الإجمالية: 966,38 مليار درهم (+0,71 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nSMI : -2,87 %\nLABEL VIE : -2,35 %\nRISMA : -2,30 %\nTGCC : -1,73 %\nAFRIQUIA GAZ : -1,64 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nBMCI : +9,98 %\nCIH : +4,23 %\nATLANTASANAD : +3,74 %\nSGTM : +3,45 %\nSONASID : +2,89 %\n\nمنطقة الشراء حسب طريقتك: 30 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
