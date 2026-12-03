@@ -1,21 +1,21 @@
 {
- "date": "2026-12-02T12:56+00:00",
+ "date": "2026-12-03T08:41+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-01 · demo=false · 78/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-02 · demo=false · 78/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du mardi 1 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n964,50\n-0,19 %\nDepuis le 1er janv. -7,18 %\n▲ 26 en hausse\n■ 7 stables\n▼ 35 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos réglage"
+   "extrait": "BVC Matin\nSéance du mercredi 2 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n958,80\n-0,59 %\nDepuis le 1er janv. -7,73 %\n▲ 18 en hausse\n■ 5 stables\n▼ 41 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos régl"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "SOTHEMA (SOT) : cours 318,00 MAD (+0,05 % sur la séance, 0,00 % sur 5 séances, -10,52 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 395,00 / 291,00 (à +9,28 % du plus bas)\nRSI 14 : 49 ; moyenne 50 j : 321,04 ; moyenne 200 j : 347,97\nLiquidité : 969 523 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 12 opérations, objectif atteint 67 %, net moyen -0,93 %\nCalcul de l'application · sans IA"
+   "extrait": "VICENNE (VCN) : cours 304,00 MAD (+0,66 % sur la séance, +2,36 % sur 5 séances, -35,18 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 495,00 / 284,00 (à +7,04 % du plus bas)\nRSI 14 : 50 ; moyenne 50 j : 303,76 ; moyenne 200 j : 367,50\nLiquidité : 4 919 083 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 25 opérations, objectif atteint 68 %, net moyen -1,13 %\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 01/12/2026\n\n26 valeurs en hausse, 35 en baisse, 7 stables.\n\nCapitalisation totale : 964,50 Mds MAD (-0,19 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nTGCC : -3,04 %\nATLANTASANAD : -2,77 %\nCFG BANK : -2,54 %\nSMI : -2,44 %\nJET CONTRACTORS : -2,40 %\n\nPlus fortes hausses (valeurs liquides) :\n\nTAQA MOROCCO : +2,56 %\nBMCI : +2,51 %\nMUTANDIS SCA : +2,18 %\nVICENNE : +1,68 %\nCDM : +1,58 %\n\nZone d'achat de votre méthode : 32 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 02/12/2026\n\n18 valeurs en hausse, 41 en baisse, 5 stables.\n\nCapitalisation totale : 958,80 Mds MAD (-0,59 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nCDM : -4,15 %\nAKDITAL : -2,88 %\nTAQA MOROCCO : -2,68 %\nSONASID : -2,60 %\nCARTIER SAADA : -2,17 %\n\nPlus fortes hausses (valeurs liquides) :\n\nSNEP : +2,49 %\nT2S GROUP HOLDING : +1,90 %\nARADEI CAPITAL : +1,02 %\nSTOKVIS NORD AFRIQUE : +0,86 %\nVICENNE : +0,66 %\n\nZone d'achat de votre méthode : 32 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n31 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,70 % par opération.\nSur l'ensemble des 40 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nSOTHEMA : -0,93 % (12 op., 67 %)\nVICENNE : -1,13 % (25 op., 68 %)\nBANK OF AFRICA : -1,15 % (39 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n31 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,71 % par opération.\nSur l'ensemble des 39 valeurs liquides testées : 0 positives, moyenne -1,81 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nVICENNE : -1,13 % (25 op., 68 %)\nBANK OF AFRICA : -1,15 % (39 op., 56 %)\nBCP : -1,16 % (74 op., 46 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la "
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nTGCC : -3,04 %, cours 605,00, à +8,13 % de son plus bas 52 sem., RSI 40\nATLANTASANAD : -2,77 %, cours 116,00, à +5,45 % de son plus bas 52 sem., RSI 49\nCFG BANK : -2,54 %, cours 190,00, à +3,83 % de son plus bas 52 sem., RSI 43\nSMI : -2,44 %, cours 3 601,00, à +30,47 % de son plus bas 52 sem., RSI 12\nJET CONTRACTORS : -2,40 %, cours 1 425,00, à +1,79 % de son plus bas 52 sem., RSI 37\nHPS : -2,04 %, cours 529,00, à +9,07 % de son plus bas 52 sem., RSI 45\nCIH : -1,54 %, cours 313,00, à +7,75 % de son plus bas 52 sem., RSI 50\nSODEP MARSA MARO"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nCDM : -4,15 %, cours 925,00, à +2,78 % de son plus bas 52 sem., RSI 47\nAKDITAL : -2,88 %, cours 1 045,00, à +6,74 % de son plus bas 52 sem., RSI 46\nTAQA MOROCCO : -2,68 %, cours 1 560,00, à 0,00 % de son plus bas 52 sem., RSI 37\nSONASID : -2,60 %, cours 1 800,00, à +16,05 % de son plus bas 52 sem., RSI 53\nCARTIER SAADA : -2,17 %, cours 18,50, à +2,78 % de son plus bas 52 sem., RSI 41\nSGTM : -1,65 %, cours 589,00, à +27,50 % de son plus bas 52 sem., RSI 48\nSALAFIN : -1,58 %, cours 418,25, à +4,30 % de son plus bas 52 sem., RSI 49\nDOUJA PROM"
   },
   "ia_verifier_ordre": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 01/12/2026\n\n26 سهم في ارتفاع، 35 في انخفاض، 7 مستقر.\n\nالرسملة الإجمالية: 964,50 مليار درهم (-0,19 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nTGCC : -3,04 %\nATLANTASANAD : -2,77 %\nCFG BANK : -2,54 %\nSMI : -2,44 %\nJET CONTRACTORS : -2,40 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nTAQA MOROCCO : +2,56 %\nBMCI : +2,51 %\nMUTANDIS SCA : +2,18 %\nVICENNE : +1,68 %\nCDM : +1,58 %\n\nمنطقة الشراء حسب طريقتك: 32 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 02/12/2026\n\n18 سهم في ارتفاع، 41 في انخفاض، 5 مستقر.\n\nالرسملة الإجمالية: 958,80 مليار درهم (-0,59 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nCDM : -4,15 %\nAKDITAL : -2,88 %\nTAQA MOROCCO : -2,68 %\nSONASID : -2,60 %\nCARTIER SAADA : -2,17 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nSNEP : +2,49 %\nT2S GROUP HOLDING : +1,90 %\nARADEI CAPITAL : +1,02 %\nSTOKVIS NORD AFRIQUE : +0,86 %\nVICENNE : +0,66 %\n\nمنطقة الشراء حسب طريقتك: 32 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
