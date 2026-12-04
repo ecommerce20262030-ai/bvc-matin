@@ -1,21 +1,21 @@
 {
- "date": "2026-12-04T15:41+00:00",
+ "date": "2026-12-04T22:22+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-03 · demo=false · 78/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-04 · demo=false · 78/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du jeudi 3 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n965,31\n+0,68 %\nDepuis le 1er janv. -7,10 %\n▲ 16 en hausse\n■ 12 stables\n▼ 33 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos réglag"
+   "extrait": "BVC Matin\nSéance du vendredi 4 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n968,46\n+0,33 %\nDepuis le 1er janv. -6,80 %\n▲ 38 en hausse\n■ 6 stables\n▼ 20 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos régl"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "VICENNE (VCN) : cours 291,60 MAD (-4,08 % sur la séance, -1,82 % sur 5 séances, -38,09 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 495,00 / 284,00 (à +2,68 % du plus bas)\nRSI 14 : 41 ; moyenne 50 j : 302,89 ; moyenne 200 j : 366,83\nLiquidité : 4 738 591 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 25 opérations, objectif atteint 68 %, net moyen -1,13 %\n\nSignaux :\n\nForte baisse (-4,1 %)\nProche du plus bas 52 sem.\n\nRègles actives :\n\nPassage sous la MM50 (vente)\nCalcul de l'application · sans IA"
+   "extrait": "VICENNE (VCN) : cours 295,00 MAD (+1,17 % sur la séance, -1,34 % sur 5 séances, -37,50 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 495,00 / 284,00 (à +3,87 % du plus bas)\nRSI 14 : 44 ; moyenne 50 j : 302,14 ; moyenne 200 j : 366,11\nLiquidité : 4 497 264 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 25 opérations, objectif atteint 68 %, net moyen -1,13 %\n\nSignaux :\n\nProche du plus bas 52 sem.\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 03/12/2026\n\n16 valeurs en hausse, 33 en baisse, 12 stables.\n\nCapitalisation totale : 965,31 Mds MAD (+0,68 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nVICENNE : -4,08 %\nSNEP : -3,85 %\nT2S GROUP HOLDING : -3,34 %\nJET CONTRACTORS : -2,82 %\nAKDITAL : -1,82 %\n\nPlus fortes hausses (valeurs liquides) :\n\nMANAGEM : +5,13 %\nMINIERE TOUISSIT : +4,62 %\nSMI : +4,41 %\nSALAFIN : +1,37 %\nRESIDENCES DAR SAADA : +0,85 %\n\nZone d'achat de votre méthode : 31 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 04/12/2026\n\n38 valeurs en hausse, 20 en baisse, 6 stables.\n\nCapitalisation totale : 968,46 Mds MAD (+0,33 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nSMI : -3,72 %\nHOLCIM MAROC : -2,31 %\nMANAGEM : -1,55 %\nSGTM : -1,36 %\nDELTA HOLDING : -0,87 %\n\nPlus fortes hausses (valeurs liquides) :\n\nAFRIQUIA GAZ : +9,54 %\nJET CONTRACTORS : +3,62 %\nMINIERE TOUISSIT : +2,94 %\nMUTANDIS SCA : +2,63 %\nTGCC : +2,32 %\n\nZone d'achat de votre méthode : 26 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n30 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,70 % par opération.\nSur l'ensemble des 39 valeurs liquides testées : 0 positives, moyenne -1,80 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nVICENNE : -1,13 % (25 op., 68 %)\nBCP : -1,16 % (74 op., 46 %)\nBANK OF AFRICA : -1,18 % (39 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la "
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n25 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,72 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,78 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nVICENNE : -1,13 % (25 op., 68 %)\nBCP : -1,16 % (74 op., 46 %)\nBANK OF AFRICA : -1,18 % (39 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la "
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nVICENNE : -4,08 %, cours 291,60, à +2,68 % de son plus bas 52 sem., RSI 41\nSNEP : -3,85 %, cours 237,50, à 0,00 % de son plus bas 52 sem., RSI 34\nT2S GROUP HOLDING : -3,34 %, cours 194,10, à +2,10 % de son plus bas 52 sem., RSI 34\nJET CONTRACTORS : -2,82 %, cours 1 380,00, à 0,00 % de son plus bas 52 sem., RSI 33\nAKDITAL : -1,82 %, cours 1 026,00, à +4,80 % de son plus bas 52 sem., RSI 42\nSONASID : -1,61 %, cours 1 771,00, à +14,18 % de son plus bas 52 sem., RSI 50\nCMGP GROUP : -1,16 %, cours 255,00, à +2,00 % de son plus bas 52 sem., RSI "
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nSMI : -3,72 %, cours 3 600,00, à +25,83 % de son plus bas 52 sem., RSI 19\nHOLCIM MAROC : -2,31 %, cours 1 605,00, à +7,00 % de son plus bas 52 sem., RSI 43\nMANAGEM : -1,55 %, cours 1 210,00, à +104,74 % de son plus bas 52 sem., RSI 37\nSGTM : -1,36 %, cours 580,00, à +25,55 % de son plus bas 52 sem., RSI 44\nDELTA HOLDING : -0,87 %, cours 45,50, à +5,57 % de son plus bas 52 sem., RSI 41\nALLIANCES : -0,83 %, cours 330,25, à +2,56 % de son plus bas 52 sem., RSI 33\nCIMENTS DU MAROC : -0,72 %, cours 1 380,00, à +1,85 % de son plus bas 52 sem., R"
   },
   "ia_verifier_ordre": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 03/12/2026\n\n16 سهم في ارتفاع، 33 في انخفاض، 12 مستقر.\n\nالرسملة الإجمالية: 965,31 مليار درهم (+0,68 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nVICENNE : -4,08 %\nSNEP : -3,85 %\nT2S GROUP HOLDING : -3,34 %\nJET CONTRACTORS : -2,82 %\nAKDITAL : -1,82 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nMANAGEM : +5,13 %\nMINIERE TOUISSIT : +4,62 %\nSMI : +4,41 %\nSALAFIN : +1,37 %\nRESIDENCES DAR SAADA : +0,85 %\n\nمنطقة الشراء حسب طريقتك: 31 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 04/12/2026\n\n38 سهم في ارتفاع، 20 في انخفاض، 6 مستقر.\n\nالرسملة الإجمالية: 968,46 مليار درهم (+0,33 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nSMI : -3,72 %\nHOLCIM MAROC : -2,31 %\nMANAGEM : -1,55 %\nSGTM : -1,36 %\nDELTA HOLDING : -0,87 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nAFRIQUIA GAZ : +9,54 %\nJET CONTRACTORS : +3,62 %\nMINIERE TOUISSIT : +2,94 %\nMUTANDIS SCA : +2,63 %\nTGCC : +2,32 %\n\nمنطقة الشراء حسب طريقتك: 26 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
