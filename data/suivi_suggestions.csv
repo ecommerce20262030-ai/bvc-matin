@@ -1,9 +1,9 @@
 date_signal,isin,nom,regle,nom_regle,sens,duree,stop_pct,statut,date_entree,prix_entree,date_sortie,prix_sortie,sortie,resultat_pct
 2026-11-17,TGC,TGCC,sous_mm50,Passage sous la MM50,vente,10,0.0,clos,2026-11-19,640.4,2026-12-03,603.0,durée atteinte,-5.84
 2026-11-23,MUT,MUTANDIS SCA,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-11-24,227.0,,230.0,,1.32
-2026-11-24,LHM,HOLCIM MAROC,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-11-25,1620.0,,1605.0,,-0.93
+2026-11-24,LHM,HOLCIM MAROC,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-11-25,1620.0,,1609.0,,-0.68
 2026-11-25,MUT,MUTANDIS SCA,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-11-26,225.0,,230.0,,2.22
 2026-11-27,MUT,MUTANDIS SCA,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-11-30,222.0,,230.0,,3.6
-2026-11-30,TGC,TGCC,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-12-01,605.0,,617.0,,1.98
+2026-11-30,TGC,TGCC,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-12-01,605.0,,610.0,,0.83
 2026-12-03,MUT,MUTANDIS SCA,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-12-04,230.0,,230.0,,0.0
-2026-12-04,LHM,HOLCIM MAROC,sous_mm50,Passage sous la MM50,vente,10,0.0,attente,,,,,,
+2026-12-04,LHM,HOLCIM MAROC,sous_mm50,Passage sous la MM50,vente,10,0.0,en_cours,2026-12-07,1609.0,,1609.0,,0.0
