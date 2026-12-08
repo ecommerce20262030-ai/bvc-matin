@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07T20:30+00:00",
+ "date": "2026-12-08T04:01+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n28 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,74 % par opération.\nSur l'ensemble des 36 valeurs liquides testées : 0 positives, moyenne -1,81 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,18 % (39 op., 56 %)\nVICENNE : -1,21 % (26 op., 65 %)\nBCP : -1,22 % (79 op., 42 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la "
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n28 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,74 % par opération.\nSur l'ensemble des 36 valeurs liquides testées : 0 positives, moyenne -1,81 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,18 % (39 op., 56 %)\nVICENNE : -1,21 % (26 op., 65 %)\nTOTALENERGIES MARKETING MAROC : -1,22 % (44 op., 57 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion"
   },
   "ia_baisses": {
    "ok": true,
