@@ -1,21 +1,21 @@
 {
- "date": "2026-12-09T01:12+00:00",
+ "date": "2026-12-09T22:02+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-08 · demo=false · 78/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-09 · demo=false · 78/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du mardi 8 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n961,96\n-0,18 %\nDepuis le 1er janv. -7,42 %\n▲ 21 en hausse\n■ 11 stables\n▼ 30 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos réglag"
+   "extrait": "BVC Matin\nSéance du mercredi 9 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n968,22\n+0,65 %\nDepuis le 1er janv. -6,82 %\n▲ 23 en hausse\n■ 12 stables\n▼ 30 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos rég"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "BANK OF AFRICA (BOA) : cours 185,00 MAD (-0,56 % sur la séance, -2,61 % sur 5 séances, -21,54 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 234,00 / 178,00 (à +3,93 % du plus bas)\nRSI 14 : 37 ; moyenne 50 j : 188,07 ; moyenne 200 j : 197,35\nLiquidité : 6 392 038 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 40 opérations, objectif atteint 58 %, net moyen -1,14 %\n\nSignaux :\n\nProche du plus bas 52 sem.\nCalcul de l'application · sans IA"
+   "extrait": "BANK OF AFRICA (BOA) : cours 186,00 MAD (+0,54 % sur la séance, -2,05 % sur 5 séances, -19,48 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 234,00 / 178,00 (à +4,49 % du plus bas)\nRSI 14 : 41 ; moyenne 50 j : 187,91 ; moyenne 200 j : 197,24\nLiquidité : 6 395 597 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 40 opérations, objectif atteint 58 %, net moyen -1,14 %\n\nSignaux :\n\nProche du plus bas 52 sem.\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 08/12/2026\n\n21 valeurs en hausse, 30 en baisse, 11 stables.\n\nCapitalisation totale : 961,96 Mds MAD (-0,18 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nAFRIQUIA GAZ : -4,04 %\nWAFA ASSURANCE : -3,48 %\nCARTIER SAADA : -2,81 %\nCIMENTS DU MAROC : -2,10 %\nCIH : -2,02 %\n\nPlus fortes hausses (valeurs liquides) :\n\nAUTO HALL : +3,33 %\nTAQA MOROCCO : +3,05 %\nSOTHEMA : +2,30 %\nT2S GROUP HOLDING : +2,08 %\nMUTANDIS SCA : +1,70 %\n\nZone d'achat de votre méthode : 28 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 09/12/2026\n\n23 valeurs en hausse, 30 en baisse, 12 stables.\n\nCapitalisation totale : 968,22 Mds MAD (+0,65 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nWAFA ASSURANCE : -5,64 %\nSTOKVIS NORD AFRIQUE : -2,15 %\nSOTHEMA : -2,02 %\nMUTANDIS SCA : -1,67 %\nTOTALENERGIES MARKETING MAROC : -1,56 %\n\nPlus fortes hausses (valeurs liquides) :\n\nMINIERE TOUISSIT : +6,44 %\nMANAGEM : +4,12 %\nDOUJA PROM ADDOHA : +3,16 %\nBCP : +2,21 %\nCIH : +1,58 %\n\nZone d'achat de votre méthode : 29 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sa"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n27 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,70 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,14 % (40 op., 58 %)\nTOTALENERGIES MARKETING MAROC : -1,22 % (44 op., 57 %)\nBCP : -1,24 % (78 op., 41 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chi"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n28 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,69 % par opération.\nSur l'ensemble des 37 valeurs liquides testées : 0 positives, moyenne -1,78 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,14 % (40 op., 58 %)\nBCP : -1,21 % (78 op., 41 %)\nWAFA ASSURANCE : -1,22 % (20 op., 60 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moye"
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nAFRIQUIA GAZ : -4,04 %, cours 3 680,00, à +11,14 % de son plus bas 52 sem., RSI 55\nWAFA ASSURANCE : -3,48 %, cours 5 405,00, à +18,58 % de son plus bas 52 sem., RSI 51\nCARTIER SAADA : -2,81 %, cours 18,32, à +1,78 % de son plus bas 52 sem., RSI 41\nCIMENTS DU MAROC : -2,10 %, cours 1 349,00, à 0,00 % de son plus bas 52 sem., RSI 35\nCIH : -2,02 %, cours 310,10, à +6,75 % de son plus bas 52 sem., RSI 47\nSALAFIN : -1,88 %, cours 417,00, à +3,99 % de son plus bas 52 sem., RSI 46\nAKDITAL : -1,46 %, cours 1 010,00, à +3,17 % de son plus bas 52 se"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nWAFA ASSURANCE : -5,64 %, cours 5 100,00, à +11,89 % de son plus bas 52 sem., RSI 41\nSTOKVIS NORD AFRIQUE : -2,15 %, cours 45,01, à 0,00 % de son plus bas 52 sem., RSI 33\nSOTHEMA : -2,02 %, cours 305,70, à +5,05 % de son plus bas 52 sem., RSI 40\nMUTANDIS SCA : -1,67 %, cours 230,00, à +9,00 % de son plus bas 52 sem., RSI 54\nTOTALENERGIES MARKETING MAROC : -1,56 %, cours 1 265,00, à 0,00 % de son plus bas 52 sem., RSI 35\nAUTO HALL : -1,44 %, cours 58,05, à +1,86 % de son plus bas 52 sem., RSI 46\nJET CONTRACTORS : -1,42 %, cours 1 390,00, à "
   },
   "ia_verifier_ordre": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 08/12/2026\n\n21 سهم في ارتفاع، 30 في انخفاض، 11 مستقر.\n\nالرسملة الإجمالية: 961,96 مليار درهم (-0,18 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nAFRIQUIA GAZ : -4,04 %\nWAFA ASSURANCE : -3,48 %\nCARTIER SAADA : -2,81 %\nCIMENTS DU MAROC : -2,10 %\nCIH : -2,02 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nAUTO HALL : +3,33 %\nTAQA MOROCCO : +3,05 %\nSOTHEMA : +2,30 %\nT2S GROUP HOLDING : +2,08 %\nMUTANDIS SCA : +1,70 %\n\nمنطقة الشراء حسب طريقتك: 28 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 09/12/2026\n\n23 سهم في ارتفاع، 30 في انخفاض، 12 مستقر.\n\nالرسملة الإجمالية: 968,22 مليار درهم (+0,65 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nWAFA ASSURANCE : -5,64 %\nSTOKVIS NORD AFRIQUE : -2,15 %\nSOTHEMA : -2,02 %\nMUTANDIS SCA : -1,67 %\nTOTALENERGIES MARKETING MAROC : -1,56 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nMINIERE TOUISSIT : +6,44 %\nMANAGEM : +4,12 %\nDOUJA PROM ADDOHA : +3,16 %\nBCP : +2,21 %\nCIH : +1,58 %\n\nمنطقة الشراء حسب طريقتك: 29 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
