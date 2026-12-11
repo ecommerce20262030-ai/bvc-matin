@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10T23:45+00:00",
+ "date": "2026-12-11T07:29+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n29 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,72 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,14 % (40 op., 58 %)\nTOTALENERGIES MARKETING MAROC : -1,22 % (45 op., 56 %)\nWAFA ASSURANCE : -1,22 % (20 op., 60 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nCon"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n29 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,72 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,14 % (40 op., 58 %)\nBCP : -1,20 % (79 op., 42 %)\nTOTALENERGIES MARKETING MAROC : -1,22 % (45 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chi"
   },
   "ia_baisses": {
    "ok": true,
