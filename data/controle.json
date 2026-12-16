@@ -1,21 +1,21 @@
 {
- "date": "2026-12-15T11:53+00:00",
+ "date": "2026-12-16T02:48+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-14 · demo=false · 77/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-15 · demo=false · 77/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du lundi 14 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n928,56\n+0,11 %\nDepuis le 1er janv. -9,48 %\n▲ 31 en hausse\n■ 9 stables\n▼ 23 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos réglag"
+   "extrait": "BVC Matin\nSéance du mardi 15 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n919,73\n-0,95 %\nDepuis le 1er janv. -10,34 %\n▲ 19 en hausse\n■ 1 stables\n▼ 43 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos régla"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "BCP (BCP) : cours 244,60 MAD (+0,25 % sur la séance, -0,16 % sur 5 séances, -13,57 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 291,00 / 230,00 (à +6,35 % du plus bas)\nRSI 14 : 42 ; moyenne 50 j : 247,93 ; moyenne 200 j : 249,41\nLiquidité : 11 443 912 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 82 opérations, objectif atteint 44 %, net moyen -1,17 %\nCalcul de l'application · sans IA"
+   "extrait": "BCP (BCP) : cours 244,00 MAD (-0,25 % sur la séance, 0,00 % sur 5 séances, -14,37 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 291,00 / 230,00 (à +6,09 % du plus bas)\nRSI 14 : 41 ; moyenne 50 j : 247,85 ; moyenne 200 j : 249,28\nLiquidité : 11 372 614 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 83 opérations, objectif atteint 43 %, net moyen -1,18 %\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 14/12/2026\n\n31 valeurs en hausse, 23 en baisse, 9 stables.\n\nCapitalisation totale : 928,56 Mds MAD (+0,11 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nAFRIQUIA GAZ : -3,70 %\nCARTIER SAADA : -2,67 %\nSTOKVIS NORD AFRIQUE : -1,89 %\nDOUJA PROM ADDOHA : -1,83 %\nARADEI CAPITAL : -1,34 %\n\nPlus fortes hausses (valeurs liquides) :\n\nHOLCIM MAROC : +6,53 %\nHPS : +5,08 %\nMINIERE TOUISSIT : +3,70 %\nTOTALENERGIES MARKETING MAROC : +3,32 %\nMUTANDIS SCA : +3,09 %\n\nZone d'achat de votre méthode : 31 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de"
+   "extrait": "Séance du 15/12/2026\n\n19 valeurs en hausse, 43 en baisse, 1 stables.\n\nCapitalisation totale : 919,73 Mds MAD (-0,95 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nTAQA MOROCCO : -5,09 %\nHPS : -4,81 %\nSNEP : -4,56 %\nDELTA HOLDING : -4,19 %\nALLIANCES : -3,31 %\n\nPlus fortes hausses (valeurs liquides) :\n\nTOTALENERGIES MARKETING MAROC : +2,97 %\nCARTIER SAADA : +2,74 %\nAFRIQUIA GAZ : +2,42 %\nCDM : +2,21 %\nSALAFIN : +1,67 %\n\nZone d'achat de votre méthode : 32 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n30 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,71 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,80 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBCP : -1,17 % (82 op., 44 %)\nBANK OF AFRICA : -1,18 % (59 op., 49 %)\nTAQA MOROCCO : -1,25 % (41 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenn"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n31 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,72 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,82 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,18 % (59 op., 49 %)\nBCP : -1,18 % (83 op., 43 %)\nVICENNE : -1,23 % (27 op., 63 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la "
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nAFRIQUIA GAZ : -3,70 %, cours 3 515,00, à +6,16 % de son plus bas 52 sem., RSI 43\nCARTIER SAADA : -2,67 %, cours 17,52, à 0,00 % de son plus bas 52 sem., RSI 32\nSTOKVIS NORD AFRIQUE : -1,89 %, cours 44,15, à 0,00 % de son plus bas 52 sem., RSI 30\nDOUJA PROM ADDOHA : -1,83 %, cours 37,50, à +44,23 % de son plus bas 52 sem., RSI 48\nARADEI CAPITAL : -1,34 %, cours 426,20, à +7,63 % de son plus bas 52 sem., RSI 46\nJET CONTRACTORS : -1,21 %, cours 1 383,00, à +0,22 % de son plus bas 52 sem., RSI 37\nSNEP : -1,03 %, cours 241,00, à +1,47 % de son"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nTAQA MOROCCO : -5,09 %, cours 1 416,00, à 0,00 % de son plus bas 52 sem., RSI 29\nHPS : -4,81 %, cours 510,10, à +5,18 % de son plus bas 52 sem., RSI 42\nSNEP : -4,56 %, cours 230,00, à 0,00 % de son plus bas 52 sem., RSI 33\nDELTA HOLDING : -4,19 %, cours 43,00, à 0,00 % de son plus bas 52 sem., RSI 34\nALLIANCES : -3,31 %, cours 320,00, à 0,00 % de son plus bas 52 sem., RSI 31\nSTOKVIS NORD AFRIQUE : -2,94 %, cours 42,85, à 0,00 % de son plus bas 52 sem., RSI 26\nSOTHEMA : -2,56 %, cours 305,00, à +4,81 % de son plus bas 52 sem., RSI 40\nCIH : "
   },
   "ia_verifier_ordre": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 14/12/2026\n\n31 سهم في ارتفاع، 23 في انخفاض، 9 مستقر.\n\nالرسملة الإجمالية: 928,56 مليار درهم (+0,11 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nAFRIQUIA GAZ : -3,70 %\nCARTIER SAADA : -2,67 %\nSTOKVIS NORD AFRIQUE : -1,89 %\nDOUJA PROM ADDOHA : -1,83 %\nARADEI CAPITAL : -1,34 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nHOLCIM MAROC : +6,53 %\nHPS : +5,08 %\nMINIERE TOUISSIT : +3,70 %\nTOTALENERGIES MARKETING MAROC : +3,32 %\nMUTANDIS SCA : +3,09 %\n\nمنطقة الشراء حسب طريقتك: 31 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 15/12/2026\n\n19 سهم في ارتفاع، 43 في انخفاض، 1 مستقر.\n\nالرسملة الإجمالية: 919,73 مليار درهم (-0,95 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nTAQA MOROCCO : -5,09 %\nHPS : -4,81 %\nSNEP : -4,56 %\nDELTA HOLDING : -4,19 %\nALLIANCES : -3,31 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nTOTALENERGIES MARKETING MAROC : +2,97 %\nCARTIER SAADA : +2,74 %\nAFRIQUIA GAZ : +2,42 %\nCDM : +2,21 %\nSALAFIN : +1,67 %\n\nمنطقة الشراء حسب طريقتك: 32 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
