@@ -1,21 +1,21 @@
 {
- "date": "2026-12-18T19:31+00:00",
+ "date": "2026-12-21T16:36+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-18 · demo=false · 77/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-21 · demo=false · 77/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du vendredi 18 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n913,33\n+0,06 %\nDepuis le 1er janv. -10,96 %\n▲ 21 en hausse\n■ 8 stables\n▼ 36 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos ré"
+   "extrait": "BVC Matin\nSéance du lundi 21 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n912,35\n-0,11 %\nDepuis le 1er janv. -11,06 %\n▲ 32 en hausse\n■ 13 stables\n▼ 23 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos régl"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "BANK OF AFRICA (BOA) : cours 179,90 MAD (+0,11 % sur la séance, -0,06 % sur 5 séances, -22,76 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 178,00 (à +1,07 % du plus bas)\nRSI 14 : 30 ; moyenne 50 j : 186,93 ; moyenne 200 j : 196,34\nLiquidité : 5 888 207 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 60 opérations, objectif atteint 53 %, net moyen -1,05 %\n\nSignaux :\n\nProche du plus bas 52 sem.\nRSI bas (30)\nCalcul de l'application · sans IA"
+   "extrait": "BANK OF AFRICA (BOA) : cours 178,00 MAD (-1,06 % sur la séance, -1,11 % sur 5 séances, -22,61 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 178,00 (à 0,00 % du plus bas)\nRSI 14 : 26 ; moyenne 50 j : 186,89 ; moyenne 200 j : 196,17\nLiquidité : 6 024 822 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 60 opérations, objectif atteint 47 %, net moyen -1,13 %\n\nSignaux :\n\nPlus bas sur 52 semaines\nRSI bas (26)\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 18/12/2026\n\n21 valeurs en hausse, 36 en baisse, 8 stables.\n\nCapitalisation totale : 913,33 Mds MAD (+0,06 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nSMI : -9,99 %\nDELTA HOLDING : -3,97 %\nTOTALENERGIES MARKETING MAROC : -3,58 %\nT2S GROUP HOLDING : -3,03 %\nSALAFIN : -2,87 %\n\nPlus fortes hausses (valeurs liquides) :\n\nSGTM : +4,64 %\nAFRIQUIA GAZ : +2,53 %\nTGCC : +1,74 %\nMANAGEM : +1,39 %\nARADEI CAPITAL : +1,19 %\n\nZone d'achat de votre méthode : 32 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 21/12/2026\n\n32 valeurs en hausse, 23 en baisse, 13 stables.\n\nCapitalisation totale : 912,35 Mds MAD (-0,11 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nSMI : -3,04 %\nSGTM : -2,54 %\nMANAGEM : -1,63 %\nARADEI CAPITAL : -1,18 %\nBANK OF AFRICA : -1,06 %\n\nPlus fortes hausses (valeurs liquides) :\n\nCDM : +3,87 %\nSNEP : +3,73 %\nCIH : +2,92 %\nALLIANCES : +2,52 %\nAUTO HALL : +2,28 %\n\nZone d'achat de votre méthode : 32 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n32 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,76 % par opération.\nSur l'ensemble des 37 valeurs liquides testées : 0 positives, moyenne -1,83 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,05 % (60 op., 53 %)\nBCP : -1,19 % (82 op., 43 %)\nWAFA ASSURANCE : -1,22 % (20 op., 60 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moye"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n32 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,75 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,80 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,13 % (60 op., 47 %)\nBCP : -1,21 % (82 op., 44 %)\nWAFA ASSURANCE : -1,24 % (21 op., 57 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moye"
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nSMI : -9,99 %, cours 3 125,00, à 0,00 % de son plus bas 52 sem., RSI 15\nDELTA HOLDING : -3,97 %, cours 43,00, à 0,00 % de son plus bas 52 sem., RSI 38\nTOTALENERGIES MARKETING MAROC : -3,58 %, cours 1 186,00, à +0,94 % de son plus bas 52 sem., RSI 35\nT2S GROUP HOLDING : -3,03 %, cours 182,30, à 0,00 % de son plus bas 52 sem., RSI 29\nSALAFIN : -2,87 %, cours 406,00, à +1,25 % de son plus bas 52 sem., RSI 36\nHPS : -2,55 %, cours 500,00, à +3,09 % de son plus bas 52 sem., RSI 39\nALLIANCES : -2,46 %, cours 317,00, à 0,00 % de son plus bas 52 se"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nSMI : -3,04 %, cours 3 030,00, à 0,00 % de son plus bas 52 sem., RSI 14\nSGTM : -2,54 %, cours 549,70, à +4,90 % de son plus bas 52 sem., RSI 40\nMANAGEM : -1,63 %, cours 1 147,00, à +86,38 % de son plus bas 52 sem., RSI 34\nARADEI CAPITAL : -1,18 %, cours 420,00, à +6,06 % de son plus bas 52 sem., RSI 41\nBANK OF AFRICA : -1,06 %, cours 178,00, à 0,00 % de son plus bas 52 sem., RSI 26\nDOUJA PROM ADDOHA : -0,82 %, cours 36,50, à +40,38 % de son plus bas 52 sem., RSI 43\nMUTANDIS SCA : -0,72 %, cours 220,00, à +4,27 % de son plus bas 52 sem., RS"
   },
   "ia_verifier_ordre": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 18/12/2026\n\n21 سهم في ارتفاع، 36 في انخفاض، 8 مستقر.\n\nالرسملة الإجمالية: 913,33 مليار درهم (+0,06 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nSMI : -9,99 %\nDELTA HOLDING : -3,97 %\nTOTALENERGIES MARKETING MAROC : -3,58 %\nT2S GROUP HOLDING : -3,03 %\nSALAFIN : -2,87 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nSGTM : +4,64 %\nAFRIQUIA GAZ : +2,53 %\nTGCC : +1,74 %\nMANAGEM : +1,39 %\nARADEI CAPITAL : +1,19 %\n\nمنطقة الشراء حسب طريقتك: 32 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 21/12/2026\n\n32 سهم في ارتفاع، 23 في انخفاض، 13 مستقر.\n\nالرسملة الإجمالية: 912,35 مليار درهم (-0,11 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nSMI : -3,04 %\nSGTM : -2,54 %\nMANAGEM : -1,63 %\nARADEI CAPITAL : -1,18 %\nBANK OF AFRICA : -1,06 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nCDM : +3,87 %\nSNEP : +3,73 %\nCIH : +2,92 %\nALLIANCES : +2,52 %\nAUTO HALL : +2,28 %\n\nمنطقة الشراء حسب طريقتك: 32 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
