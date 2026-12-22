@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21T22:26+00:00",
+ "date": "2026-12-22T14:47+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "BANK OF AFRICA (BOA) : cours 178,00 MAD (-1,06 % sur la séance, -1,11 % sur 5 séances, -22,61 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 178,00 (à 0,00 % du plus bas)\nRSI 14 : 26 ; moyenne 50 j : 186,89 ; moyenne 200 j : 196,17\nLiquidité : 6 024 822 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 60 opérations, objectif atteint 47 %, net moyen -1,13 %\n\nSignaux :\n\nPlus bas sur 52 semaines\nRSI bas (26)\nCalcul de l'application · sans IA"
+   "extrait": "BANK OF AFRICA (BOA) : cours 178,00 MAD (-1,06 % sur la séance, -1,11 % sur 5 séances, -22,61 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 178,00 (à 0,00 % du plus bas)\nRSI 14 : 26 ; moyenne 50 j : 186,89 ; moyenne 200 j : 196,17\nLiquidité : 6 024 822 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 60 opérations, objectif atteint 48 %, net moyen -1,13 %\n\nSignaux :\n\nPlus bas sur 52 semaines\nRSI bas (26)\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n32 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,75 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,80 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,13 % (60 op., 47 %)\nBCP : -1,21 % (82 op., 44 %)\nWAFA ASSURANCE : -1,24 % (21 op., 57 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moye"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n32 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,75 % par opération.\nSur l'ensemble des 38 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,13 % (60 op., 48 %)\nBCP : -1,18 % (82 op., 44 %)\nWAFA ASSURANCE : -1,24 % (21 op., 57 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moye"
   },
   "ia_baisses": {
    "ok": true,
