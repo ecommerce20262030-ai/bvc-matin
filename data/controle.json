@@ -1,21 +1,21 @@
 {
- "date": "2026-12-25T20:26+00:00",
+ "date": "2026-12-28T17:30+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-25 · demo=false · 77/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-28 · demo=false · 77/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du vendredi 25 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n911,83\n-0,07 %\nDepuis le 1er janv. -11,11 %\n▲ 37 en hausse\n■ 5 stables\n▼ 22 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos ré"
+   "extrait": "BVC Matin\nSéance du lundi 28 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n914,91\n+0,34 %\nDepuis le 1er janv. -10,81 %\n▲ 32 en hausse\n■ 12 stables\n▼ 20 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos régl"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "BANK OF AFRICA (BOA) : cours 178,00 MAD (+1,71 % sur la séance, -1,06 % sur 5 séances, -22,61 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 175,00 (à +1,71 % du plus bas)\nRSI 14 : 35 ; moyenne 50 j : 186,49 ; moyenne 200 j : 195,41\nLiquidité : 6 710 948 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 61 opérations, objectif atteint 49 %, net moyen -1,11 %\n\nSignaux :\n\nVolume ×5,5 la moyenne\nProche du plus bas 52 sem.\n\nRègles actives :\n\nSortie de survente (RSI) (achat)\nCalcul de l'application · sans I"
+   "extrait": "BANK OF AFRICA (BOA) : cours 178,90 MAD (+0,51 % sur la séance, +0,51 % sur 5 séances, -17,18 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 175,00 (à +2,23 % du plus bas)\nRSI 14 : 38 ; moyenne 50 j : 186,39 ; moyenne 200 j : 195,21\nLiquidité : 6 765 259 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 60 opérations, objectif atteint 48 %, net moyen -1,18 %\n\nSignaux :\n\nProche du plus bas 52 sem.\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 25/12/2026\n\n37 valeurs en hausse, 22 en baisse, 5 stables.\n\nCapitalisation totale : 911,83 Mds MAD (-0,07 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nCIH : -7,78 %\nCMGP GROUP : -5,42 %\nITISSALAT AL-MAGHRIB : -3,97 %\nDELTA HOLDING : -3,53 %\nCASH PLUS : -3,35 %\n\nPlus fortes hausses (valeurs liquides) :\n\nSGTM : +5,66 %\nSTOKVIS NORD AFRIQUE : +4,58 %\nATLANTASANAD : +3,70 %\nTAQA MOROCCO : +3,33 %\nCIMENTS DU MAROC : +3,17 %\n\nZone d'achat de votre méthode : 30 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 28/12/2026\n\n32 valeurs en hausse, 20 en baisse, 12 stables.\n\nCapitalisation totale : 914,91 Mds MAD (+0,34 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nDELTA HOLDING : -3,29 %\nRISMA : -2,60 %\nMINIERE TOUISSIT : -2,31 %\nCDM : -1,94 %\nJET CONTRACTORS : -1,89 %\n\nPlus fortes hausses (valeurs liquides) :\n\nSONASID : +3,76 %\nCMGP GROUP : +3,50 %\nITISSALAT AL-MAGHRIB : +3,45 %\nDOUJA PROM ADDOHA : +3,03 %\nSALAFIN : +2,75 %\n\nZone d'achat de votre méthode : 28 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,19 +23,19 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n30 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,75 % par opération.\nSur l'ensemble des 36 valeurs liquides testées : 0 positives, moyenne -1,83 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,11 % (61 op., 49 %)\nBCP : -1,16 % (83 op., 45 %)\nVICENNE : -1,24 % (28 op., 64 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la "
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n28 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,77 % par opération.\nSur l'ensemble des 35 valeurs liquides testées : 0 positives, moyenne -1,81 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,18 % (60 op., 48 %)\nVICENNE : -1,24 % (28 op., 64 %)\nTAQA MOROCCO : -1,29 % (43 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en mo"
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nCIH : -7,78 %, cours 308,00, à +6,02 % de son plus bas 52 sem., RSI 48\nCMGP GROUP : -5,42 %, cours 227,00, à 0,00 % de son plus bas 52 sem., RSI 19\nITISSALAT AL-MAGHRIB : -3,97 %, cours 87,00, à +4,82 % de son plus bas 52 sem., RSI 45\nDELTA HOLDING : -3,53 %, cours 41,00, à 0,00 % de son plus bas 52 sem., RSI 30\nCASH PLUS : -3,35 %, cours 202,00, à +1,00 % de son plus bas 52 sem., RSI 42\nHOLCIM MAROC : -1,69 %, cours 1 573,00, à +4,87 % de son plus bas 52 sem., RSI 46\nHPS : -1,56 %, cours 505,00, à +4,12 % de son plus bas 52 sem., RSI 43\nS"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nDELTA HOLDING : -3,29 %, cours 39,65, à 0,00 % de son plus bas 52 sem., RSI 26\nRISMA : -2,60 %, cours 292,20, à +2,17 % de son plus bas 52 sem., RSI 45\nMINIERE TOUISSIT : -2,31 %, cours 3 770,00, à +117,92 % de son plus bas 52 sem., RSI 52\nCDM : -1,94 %, cours 908,00, à +0,89 % de son plus bas 52 sem., RSI 46\nJET CONTRACTORS : -1,89 %, cours 1 398,00, à +5,83 % de son plus bas 52 sem., RSI 47\nSGTM : -1,79 %, cours 550,00, à +4,96 % de son plus bas 52 sem., RSI 45\nTAQA MOROCCO : -1,08 %, cours 1 380,00, à +2,22 % de son plus bas 52 sem., RS"
   },
   "ia_verifier_ordre": {
    "ok": true,
-   "extrait": "Achat de 5 AFMA à 1 250,00 MAD (montant 6 250 MAD)\n\nÉcart avec le dernier cours (1 250,00 MAD) : 0,00 %\nFrais d'achat : 45,00 MAD ; coût total : 6 295 MAD\nRevente minimum sans perte : 1 269,41 MAD (+1,55 %)\nÀ l'objectif (+2 %, 1 275,00 MAD) : gain net 28 MAD\nÀ la sortie (-3 %, 1 212,50 MAD) : perte nette -282 MAD\nPoids dans votre capital : 12,6 % (prévu par ligne : 10 000 MAD)\n\nPoints d'attention :\n\nValeur peu liquide : acheter et revendre au prix voulu peut être difficile.\nTrop peu d'opérations passées pour juger la méthode sur cette valeur.\n\nLa décision vous appartient.\n\nCalcul de l'applicat"
+   "extrait": "Achat de 5 AFMA à 1 250,00 MAD (montant 6 250 MAD)\n\nÉcart avec le dernier cours (1 250,00 MAD) : 0,00 %\nFrais d'achat : 45,00 MAD ; coût total : 6 295 MAD\nRevente minimum sans perte : 1 269,41 MAD (+1,55 %)\nÀ l'objectif (+2 %, 1 275,00 MAD) : gain net 28 MAD\nÀ la sortie (-3 %, 1 212,50 MAD) : perte nette -282 MAD\nPoids dans votre capital : 12,6 % (prévu par ligne : 10 000 MAD)\n\nPoints d'attention :\n\nValeur non échangée à la dernière séance : le cours affiché peut être ancien.\nValeur peu liquide : acheter et revendre au prix voulu peut être difficile.\n\nLa décision vous appartient.\n\nCalcul de l'"
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 25/12/2026\n\n37 سهم في ارتفاع، 22 في انخفاض، 5 مستقر.\n\nالرسملة الإجمالية: 911,83 مليار درهم (-0,07 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nCIH : -7,78 %\nCMGP GROUP : -5,42 %\nITISSALAT AL-MAGHRIB : -3,97 %\nDELTA HOLDING : -3,53 %\nCASH PLUS : -3,35 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nSGTM : +5,66 %\nSTOKVIS NORD AFRIQUE : +4,58 %\nATLANTASANAD : +3,70 %\nTAQA MOROCCO : +3,33 %\nCIMENTS DU MAROC : +3,17 %\n\nمنطقة الشراء حسب طريقتك: 30 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 28/12/2026\n\n32 سهم في ارتفاع، 20 في انخفاض، 12 مستقر.\n\nالرسملة الإجمالية: 914,91 مليار درهم (+0,34 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nDELTA HOLDING : -3,29 %\nRISMA : -2,60 %\nMINIERE TOUISSIT : -2,31 %\nCDM : -1,94 %\nJET CONTRACTORS : -1,89 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nSONASID : +3,76 %\nCMGP GROUP : +3,50 %\nITISSALAT AL-MAGHRIB : +3,45 %\nDOUJA PROM ADDOHA : +3,03 %\nSALAFIN : +2,75 %\n\nمنطقة الشراء حسب طريقتك: 28 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
