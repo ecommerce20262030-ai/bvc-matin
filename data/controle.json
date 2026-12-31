@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31T15:03+00:00",
+ "date": "2026-12-31T21:14+00:00",
  "etapes": {
   "accueil": {
    "ok": true,
-   "extrait": "séance 2026-12-30 · demo=false · 77/81 valeurs · 5 propositions"
+   "extrait": "séance 2026-12-31 · demo=false · 77/81 valeurs · 5 propositions"
   },
   "fiche": {
    "ok": true,
-   "extrait": "BVC Matin\nSéance du mercredi 30 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n922,04\n+0,53 %\nDepuis le 1er janv. -10,11 %\n▲ 33 en hausse\n■ 12 stables\n▼ 16 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos r"
+   "extrait": "BVC Matin\nSéance du jeudi 31 décembre 2026\nع\n📲 Installer BVC Matin sur ce téléphone\nL'application s'ouvrira en plein écran depuis son icône, comme une application normale.\nOuvre cette page dans Chrome\nTouche le menu ⋮ en haut à droite\nTouche « Installer l'application » ou « Ajouter à l'écran d'accueil », puis confirme\nPlus tard\nCapitalisation · Mds MAD\n922,28\n+0,03 %\nDepuis le 1er janv. -10,09 %\n▲ 27 en hausse\n■ 8 stables\n▼ 30 en baisse\nPropositions du jour\nModifier\nRevente à +2,00 % · sortie à -3,00 % · 5 séances · 10 000 MAD par valeur\nAucune valeur n'est favorable aujourd'hui avec vos régla"
   },
   "ia_analyser_valeur": {
    "ok": true,
-   "extrait": "BANK OF AFRICA (BOA) : cours 180,00 MAD (0,00 % sur la séance, +2,86 % sur 5 séances, -17,43 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 231,45 / 175,00 (à +2,86 % du plus bas)\nRSI 14 : 42 ; moyenne 50 j : 186,37 ; moyenne 200 j : 194,85\nLiquidité : 6 773 660 MAD échangés par jour en moyenne (liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 60 opérations, objectif atteint 48 %, net moyen -1,12 %\n\nSignaux :\n\nProche du plus bas 52 sem.\nCalcul de l'application · sans IA"
+   "extrait": "WAFA ASSURANCE (WAA) : cours 5 000,00 MAD (-1,54 % sur la séance, +1,83 % sur 5 séances, +4,08 % sur 1 an).\n\nPlus haut / plus bas 52 sem. : 6 000,00 / 4 558,00 (à +9,70 % du plus bas)\nRSI 14 : 45 ; moyenne 50 j : 5 209,32 ; moyenne 200 j : 5 283,40\nLiquidité : 4 722 281 MAD échangés par jour en moyenne (peu liquide)\nDans la zone d'achat de votre méthode aujourd'hui.\nVotre méthode sur cette valeur (~3 ans) : 21 opérations, objectif atteint 62 %, net moyen -0,87 %\n\nSignaux :\n\nVolume ×77,7 la moyenne\nCalcul de l'application · sans IA"
   },
   "ia_resume_marche": {
    "ok": true,
-   "extrait": "Séance du 30/12/2026\n\n33 valeurs en hausse, 16 en baisse, 12 stables.\n\nCapitalisation totale : 922,04 Mds MAD (+0,53 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nSALAFIN : -3,49 %\nSMI : -3,00 %\nDOUJA PROM ADDOHA : -1,32 %\nCFG BANK : -1,04 %\nMINIERE TOUISSIT : -1,00 %\n\nPlus fortes hausses (valeurs liquides) :\n\nCOSUMAR : +4,24 %\nDELTA HOLDING : +2,40 %\nRISMA : +1,35 %\nVICENNE : +1,06 %\nTGCC : +1,04 %\n\nZone d'achat de votre méthode : 23 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
+   "extrait": "Séance du 31/12/2026\n\n27 valeurs en hausse, 30 en baisse, 8 stables.\n\nCapitalisation totale : 922,28 Mds MAD (+0,03 % sur la séance).\n\nPlus fortes baisses (valeurs liquides) :\n\nDOUJA PROM ADDOHA : -5,24 %\nMINIERE TOUISSIT : -4,04 %\nATLANTASANAD : -3,66 %\nCMGP GROUP : -2,92 %\nITISSALAT AL-MAGHRIB : -2,72 %\n\nPlus fortes hausses (valeurs liquides) :\n\nCIH : +4,58 %\nRESIDENCES DAR SAADA : +3,12 %\nTGCC : +3,08 %\nCDM : +2,40 %\nCOSUMAR : +2,33 %\n\nZone d'achat de votre méthode : 25 valeur(s) liquide(s), dont 0 avec un résultat net moyen positif sur ~3 ans.\n\nCalcul de l'application · sans IA"
   },
   "ia_portefeuille": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "ia_strategie": {
    "ok": true,
-   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n23 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,71 % par opération.\nSur l'ensemble des 32 valeurs liquides testées : 0 positives, moyenne -1,81 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,12 % (60 op., 48 %)\nVICENNE : -1,24 % (28 op., 64 %)\nTAQA MOROCCO : -1,29 % (43 op., 56 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en mo"
+   "extrait": "Votre méthode : revente à +2 %, sortie à -3 %, au plus 5 séances. Résultats sur ~3 ans, frais inclus :\n\n25 valeur(s) liquide(s) sont en zone d'achat aujourd'hui ; 0 ont un résultat net moyen positif. Moyenne : -1,73 % par opération.\nSur l'ensemble des 36 valeurs liquides testées : 0 positives, moyenne -1,79 % par opération.\n\nMeilleurs historiques parmi la zone d'achat :\n\nBANK OF AFRICA : -1,12 % (60 op., 48 %)\nVICENNE : -1,25 % (29 op., 62 %)\nSNEP : -1,34 % (61 op., 54 %)\n\nFrais aller-retour ≈ 1,55 % : il faut au moins +1,55 % de hausse pour ne rien perdre.\n\nConclusion chiffrée : en moyenne la"
   },
   "ia_baisses": {
    "ok": true,
-   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nSALAFIN : -3,49 %, cours 415,00, à +3,75 % de son plus bas 52 sem., RSI 50\nSMI : -3,00 %, cours 3 005,00, à +0,17 % de son plus bas 52 sem., RSI 21\nDOUJA PROM ADDOHA : -1,32 %, cours 37,99, à +46,12 % de son plus bas 52 sem., RSI 54\nCFG BANK : -1,04 %, cours 190,00, à +3,83 % de son plus bas 52 sem., RSI 47\nMINIERE TOUISSIT : -1,00 %, cours 3 960,00, à +128,90 % de son plus bas 52 sem., RSI 57\nARADEI CAPITAL : -0,70 %, cours 425,00, à +5,99 % de son plus bas 52 sem., RSI 48\nJET CONTRACTORS : -0,70 %, cours 1 410,00, à +6,74 % de son plus b"
+   "extrait": "Plus fortes baisses de la séance (valeurs liquides) :\n\nDOUJA PROM ADDOHA : -5,24 %, cours 36,00, à +38,46 % de son plus bas 52 sem., RSI 42\nMINIERE TOUISSIT : -4,04 %, cours 3 800,00, à +119,65 % de son plus bas 52 sem., RSI 51\nATLANTASANAD : -3,66 %, cours 108,00, à 0,00 % de son plus bas 52 sem., RSI 38\nCMGP GROUP : -2,92 %, cours 233,00, à +2,64 % de son plus bas 52 sem., RSI 34\nITISSALAT AL-MAGHRIB : -2,72 %, cours 89,30, à +7,59 % de son plus bas 52 sem., RSI 51\nRISMA : -2,33 %, cours 293,00, à +2,45 % de son plus bas 52 sem., RSI 46\nSNEP : -2,18 %, cours 229,00, à +2,10 % de son plus bas"
   },
   "ia_verifier_ordre": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "ia_arabe": {
    "ok": true,
-   "extrait": "حصة 30/12/2026\n\n33 سهم في ارتفاع، 16 في انخفاض، 12 مستقر.\n\nالرسملة الإجمالية: 922,04 مليار درهم (+0,53 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nSALAFIN : -3,49 %\nSMI : -3,00 %\nDOUJA PROM ADDOHA : -1,32 %\nCFG BANK : -1,04 %\nMINIERE TOUISSIT : -1,00 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nCOSUMAR : +4,24 %\nDELTA HOLDING : +2,40 %\nRISMA : +1,35 %\nVICENNE : +1,06 %\nTGCC : +1,04 %\n\nمنطقة الشراء حسب طريقتك: 23 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
+   "extrait": "حصة 31/12/2026\n\n27 سهم في ارتفاع، 30 في انخفاض، 8 مستقر.\n\nالرسملة الإجمالية: 922,28 مليار درهم (+0,03 % في الحصة).\n\nأكبر الانخفاضات (أسهم سائلة):\n\nDOUJA PROM ADDOHA : -5,24 %\nMINIERE TOUISSIT : -4,04 %\nATLANTASANAD : -3,66 %\nCMGP GROUP : -2,92 %\nITISSALAT AL-MAGHRIB : -2,72 %\n\nأكبر الارتفاعات (أسهم سائلة):\n\nCIH : +4,58 %\nRESIDENCES DAR SAADA : +3,12 %\nTGCC : +3,08 %\nCDM : +2,40 %\nCOSUMAR : +2,33 %\n\nمنطقة الشراء حسب طريقتك: 25 سهم سائل، منها 0 بنتيجة صافية متوسطة إيجابية على ~3 سنوات.\n\nحساب التطبيق · بدون ذكاء اصطناعي"
   }
  },
  "erreurs_page": [],
